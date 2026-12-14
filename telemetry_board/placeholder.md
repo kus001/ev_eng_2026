@@ -1,6 +1,7 @@
 ## Journal
 
 #### 2026/12/14
+
 ---
 speed & acceleration – Ahilan STMicroelectronics ASM330LHH
 ---
